@@ -23,7 +23,7 @@
 
 ### 📂 Портфолио и пет-проекты
 
-#### 🚀 Пет-проект: [StrongTeamTest — Фреймворк автотестирования (Playwright + JS)](https://github.com)
+#### 🚀 Пет-проект: [StrongTeamTest — Фреймворк автотестирования (Playwright + JS)](https://github.com/yarmetal/StrongTeamTest)
 
 Комплексный фреймворк для автоматизированного тестирования веб-сайта [strongteam.tech](https://strongteam.tech), построенный по архитектуре реального коммерческого проекта:
 * **Стек:** `JavaScript`, `Playwright`, `Page Object Model (POM)`, `Allure Report`, `GitHub Actions (CI)`.
