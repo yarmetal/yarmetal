@@ -47,6 +47,6 @@
 
 ### 📂 Мои проекты
 
-> 👉 **[Посмотреть все 50 репозиториев →](https://github.com?tab=repositories)**
+> 👉 **[Посмотреть все 50 репозиториев →](https://github.com/yarmetal?tab=repositories)**
 
 ---
